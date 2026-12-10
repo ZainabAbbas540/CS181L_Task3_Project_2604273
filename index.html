@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File Organiser</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<main>
+  <h1>File Organiser</h1>
+  <p class="sub">Add files and they are sorted into folders by type. Nothing is uploaded: everything stays in your browser.</p>
+
+  <div class="drop" id="drop">
+    <p>Drag and drop files here, or choose them.</p>
+    <button class="btn" id="pickFiles" type="button">Choose files</button>
+    <button class="btn ghost" id="pickFolder" type="button">Choose a folder</button>
+    <input type="file" id="fileInput" multiple>
+    <input type="file" id="folderInput" webkitdirectory>
+  </div>
+
+  <div class="toolbar">
+    <input type="search" id="search" placeholder="Search by file name" aria-label="Search by file name">
+    <select id="sort" aria-label="Sort files">
+      <option value="name">Sort by name</option>
+      <option value="size">Sort by size (largest first)</option>
+      <option value="date">Sort by date (newest first)</option>
+    </select>
+    <button class="btn danger" id="clear" type="button">Clear all</button>
+    <span class="stats" id="stats"></span>
+  </div>
+
+  <div id="folders"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
