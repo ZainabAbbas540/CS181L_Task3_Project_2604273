@@ -48,7 +48,7 @@ h1 { font-size: 1.7rem; margin: 0 0 4px; }
 .drop .btn + .btn { margin-left: 8px; }
 input[type="file"] { display: none; }
 
-/* Toolbar */
+/* My Toolbar */
 .toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 12px; align-items: center; }
 .toolbar input[type="search"], .toolbar select {
   font: inherit; padding: 8px 10px; border: 1px solid var(--line);
@@ -57,7 +57,7 @@ input[type="file"] { display: none; }
 .toolbar input[type="search"] { flex: 1 1 200px; }
 .stats { color: var(--muted); font-size: .9rem; margin-left: auto; }
 
-/* Folders */
+/* All Folders */
 details.folder {
   background: var(--panel);
   border: 1px solid var(--line);
