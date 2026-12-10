@@ -1,4 +1,4 @@
-// Which extensions go into which folder.
+// Which extensions go into which folder. 
 const CATEGORIES = {
   Images:    { color: "#2e9e6b", ext: ["jpg","jpeg","png","gif","webp","svg","bmp","ico"] },
   Documents: { color: "#1d5fd1", ext: ["pdf","doc","docx","txt","rtf","odt","ppt","pptx","xls","xlsx","csv"] },
@@ -9,12 +9,12 @@ const CATEGORIES = {
   Other:     { color: "#6b7785", ext: [] }
 };
 
-let files = [];  // every file the user has added
+let files = [];  // every file the user has addeddd
 
 const $ = id => document.getElementById(id);
 const drop = $("drop"), foldersEl = $("folders");
 
-// Find the folder for a file name.
+// Find the folder for a file name here
 function categoryOf(name) {
   const ext = name.includes(".") ? name.split(".").pop().toLowerCase() : "";
   for (const [cat, info] of Object.entries(CATEGORIES)) {
